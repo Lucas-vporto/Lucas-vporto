@@ -1,4 +1,4 @@
-# Olá! Sou o Lucas 👋
+# Seja Bem-vindo! 👋
 
 Sou estudante de Ciência da Computação no CEUB. Como este é o espaço onde guardo meus projetos e ideias, quero ser mais pessoal por aqui.
 
